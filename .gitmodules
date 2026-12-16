@@ -1,3 +1,3 @@
-[submodule "content/NMV-Base-Game"]
-	path = content/NMV-Base-Game
+[submodule "content/SINGULARITY"]
+	path = content/SINGULARITY
 	url = https://github.com/DuskieWhy/NMV-Base-Game
